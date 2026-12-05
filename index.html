@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة إدارة الموارد البشرية والدوام</title>
+    <meta name="description" content="منظومة متقدمة لإدارة الحضور والانصراف، الورديات، وساعات التدريس الجامعية بنظام التتبع الميداني الذكي">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://firestore.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap">
+    <link rel="stylesheet" href="/css/style.css?v=20261129">
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="glass-panel login-box">
+            <div class="logo-container">
+                <img id="orgLoginLogo" src="" alt="شعار المنشأة" class="org-logo-img" style="margin: 0 auto 12px;">
+                <h1 class="logo-text" style="font-size: 2.1rem; line-height: 1.4; margin-bottom: 8px;">
+                    <span>منظومة</span>
+                    <span class="neon-text floating-text" style="display: inline-block; margin-right: 8px;">إدارة الدوام</span>
+                </h1>
+                <p class="subtitle" id="orgLoginSubtitle">بوابة تسجيل دخول مسؤولي المنشأة والكوادر الإدارية</p>
+            </div>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="orgCode">كود المؤسسة المعتمد</label>
+                    <input type="text" id="orgCode" placeholder="أدخل كود المؤسسة المعتمد..." autocomplete="organization" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">كلمة المرور</label>
+                    <input type="password" id="password" placeholder="••••••••" autocomplete="current-password" required>
+                </div>
+                <div id="loginMessage" style="display: none; padding: 12px 14px; border-radius: 8px; margin-bottom: 16px; font-size: 0.9rem; line-height: 1.6;"></div>
+                <button type="submit" class="btn-primary">تسجيل الدخول</button>
+            </form>
+            <div style="margin-top: 22px; text-align: center; border-top: 1px solid var(--glass-border); padding-top: 14px;">
+                <p style="font-size: 0.82rem; color: var(--text-secondary); margin: 0; line-height: 1.6;">
+                    بوابة الادارة والمتابعة
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Firebase SDKs (v9 modular) -->
+    <script type="module" src="/js/auth.js?v=20261129"></script>
+</body>
+</html>

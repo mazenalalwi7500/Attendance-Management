@@ -1,0 +1,12 @@
+{
+  "name": "prism-trust-admin",
+  "version": "1.0.0",
+  "description": "Prism Trust Admin Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "echo 'No build step required'"
+  },
+  "dependencies": {}
+}

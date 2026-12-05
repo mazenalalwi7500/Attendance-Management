@@ -1,0 +1,8 @@
+{
+  "name": "Prism Trust",
+  "description": "Organization Web Dashboard for Prism Trust Smart Attendance System",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
